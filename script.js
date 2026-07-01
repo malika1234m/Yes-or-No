@@ -281,8 +281,8 @@ document.getElementById('btn-set-date').addEventListener('click', () => {
 const moodCaptions = {
   'Coffee date ☕': 'Coffee dates are the best icebreakers ☕💕',
   'Dinner 🍝': 'Nothing says romance like good food 🍝✨',
-  'Movie night 🎬': 'Popcorn, cozy seats, and you 🎬🍿',
-  'Picnic 🧺': 'Sunshine, snacks, and us 🧺🌼',
+  'Movie 🎬': 'Popcorn, cozy seats, and you 🎬🍿',
+  'Lunch 🥪': 'A little midday date sounds perfect 🥪😋',
   'Sunset walk 🌅': 'Golden hour with you sounds perfect 🌅💛',
   'Surprise me 🎉': 'Ooh, a mystery date — I love it 🎉🔮',
 };
