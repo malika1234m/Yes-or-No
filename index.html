@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Will you go on a date with me? 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="hearts-canvas"></canvas>
+
+<main class="stage">
+
+  <!-- SCREEN 1 -->
+  <section class="screen active" id="screen-1">
+    <div class="card">
+      <p class="emoji-row">💘🌷💌</p>
+      <h1>Will you go on a date with me?</h1>
+      <div class="btn-row" id="btn-row-1">
+        <button class="btn btn-yes" id="btn-yes">Yes</button>
+        <button class="btn btn-no" id="btn-no">No</button>
+      </div>
+      <p class="dodge-taunt" id="dodge-taunt"></p>
+    </div>
+  </section>
+
+  <!-- SCREEN 2 -->
+  <section class="screen" id="screen-2">
+    <div class="card">
+      <p class="emoji-row">😳✨</p>
+      <h1>WAIT YOU ACTUALLY SAID YES??</h1>
+      <p class="small-text">I was thinking you were going to say no...</p>
+      <div class="btn-row">
+        <button class="btn btn-yes" id="btn-okay">okay okay</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3 -->
+  <section class="screen" id="screen-3">
+    <div class="card">
+      <p class="emoji-row">📅⏰</p>
+      <h1>So, when are you free?</h1>
+      <div class="form-group">
+        <label for="date-input">Pick a date</label>
+        <input type="date" id="date-input" required />
+      </div>
+      <div class="form-group">
+        <label>Pick a time (12 PM – 8 PM)</label>
+        <div class="time-slots" id="time-slots"></div>
+      </div>
+      <p class="locked-preview" id="locked-preview"></p>
+      <p class="error-text" id="datetime-error">Pick both a date and a time first 🥺</p>
+      <div class="btn-row">
+        <button class="btn btn-yes" id="btn-set-date">Set the date</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 4 -->
+  <section class="screen" id="screen-4">
+    <div class="card">
+      <p class="emoji-row">🍓🎬☕</p>
+      <h1>What are we feeling?</h1>
+      <div class="mood-grid" id="mood-grid">
+        <button class="mood-item" data-mood="Coffee date ☕">☕<span>Coffee date</span></button>
+        <button class="mood-item" data-mood="Dinner 🍝">🍝<span>Dinner</span></button>
+        <button class="mood-item" data-mood="Movie night 🎬">🎬<span>Movie night</span></button>
+        <button class="mood-item" data-mood="Picnic 🧺">🧺<span>Picnic</span></button>
+        <button class="mood-item" data-mood="Sunset walk 🌅">🌅<span>Sunset walk</span></button>
+        <button class="mood-item" data-mood="Surprise me 🎉">🎉<span>Surprise me</span></button>
+      </div>
+      <p class="mood-caption" id="mood-caption"></p>
+      <div class="btn-row">
+        <button class="btn btn-yes" id="btn-confirm-mood" disabled>Let's go</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 5 -->
+  <section class="screen" id="screen-5">
+    <div class="card">
+      <p class="emoji-row">💖🎉💖</p>
+      <h1>Glad you didn't say no.</h1>
+      <p class="small-text">Be ready, I'll come pick you up at the time you selected.</p>
+      <div class="summary">
+        <div class="summary-row">
+          <span class="summary-label">Date</span>
+          <span class="summary-value" id="summary-date">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Time</span>
+          <span class="summary-value" id="summary-time">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Vibe</span>
+          <span class="summary-value" id="summary-mood">—</span>
+        </div>
+      </div>
+      <p class="countdown" id="countdown"></p>
+    </div>
+  </section>
+
+</main>
+
+<div id="fx-layer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
